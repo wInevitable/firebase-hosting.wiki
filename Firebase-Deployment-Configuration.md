@@ -140,3 +140,7 @@ This parameter forces redirect URLs to either add (true) or remove (false) trail
 ## Glob Pattern Matching
 
 See this [Wiki Article](http://mywiki.wooledge.org/glob) for an in-depth explanation.
+
+## Firebase
+
+See the [Firebase documentation](https://firebase.google.com/docs/hosting/full-config) for full details.
